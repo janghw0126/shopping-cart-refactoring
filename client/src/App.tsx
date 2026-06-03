@@ -1,10 +1,9 @@
-import './App.css'
-import ProductSection from './ProductSection'
+import "./App.css";
+import ProductSection from "./ProductSection";
+import { fetchApi } from "./Infrastructure/fetchApi";
 
 function App() {
-  return (
-    <ProductSection />
-  )
+  return <ProductSection api={fetchApi} />;
 }
 
-export default App
+export default App;
