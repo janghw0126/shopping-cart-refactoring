@@ -1,5 +1,5 @@
 import type { Product } from "../domain/Product";
-import type { ProductRepository } from "../Repository/ProductRepository";
+import type { ProductRepository } from "../repository/ProductRepository";
 
 export const fetchApi: ProductRepository = {
   async findAll() {

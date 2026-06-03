@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { validateProduct } from "../domain/Product";
 
 import type { Product } from "../domain/Product";
-import type { ProductRepository } from "../Repository/ProductRepository";
+import type { ProductRepository } from "../repository/ProductRepository";
 
 export function useProducts(api: ProductRepository) {
   const [products, setProducts] = useState<Product[]>([]);

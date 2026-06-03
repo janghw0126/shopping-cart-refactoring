@@ -1,7 +1,6 @@
 import { useState } from "react";
-import { useProducts } from "./Application/useProducts";
-
-import type { ProductRepository } from "./Repository/ProductRepository";
+import type { ProductRepository } from "../repository/ProductRepository";
+import { useProducts } from "../application/useProducts";
 
 interface ApiProps {
   api: ProductRepository;

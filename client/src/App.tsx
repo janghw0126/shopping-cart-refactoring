@@ -1,6 +1,6 @@
 import "./App.css";
-import ProductSection from "./ProductSection";
-import { fetchApi } from "./Infrastructure/fetchApi";
+import { fetchApi } from "./infrastructure/fetchApi";
+import ProductSection from "./presentation/ProductSection";
 
 function App() {
   return <ProductSection api={fetchApi} />;
